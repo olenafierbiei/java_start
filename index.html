@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript</title>
+  <script src="external.js"></script>
+  <script>
+    console.log("JS завантажено у head");
+  </script>
+</head>
+</head>
+
+<body>
+  <h1>Основи JavaScript</h1>
+
+  <button onclick="alert('Ви натиснули кнопку!')">Натисни мене</button>
+
+  <script>
+    /* СПОСОБИ КОМЕНТУВАННЯ КОДУ:
+    */
+
+    // 1. Однорядковий коментар (Single-line)
+
+    /* 2. Багаторядковий коментар 
+       (Multi-line)
+    */
+
+    /**
+     * 3. JSDoc коментар (спеціальний формат для документації)
+     * @param {string} name
+     */
+
+
+    /* ЗМІННІ ДЛЯ ІМЕНІ ТА ПРІЗВИЩА:
+    */
+
+    // 4 Правильні (валідна назва):
+    let firstName = "Іван";     // camelCase (стандарт JS)
+    let last_name = "Сірко";    // snake_case
+    let userSurname = "Петров"; // Описова назва
+    let _name = "Андрій";       // Дозволено починати з підкреслення
+
+    // 5 Неправильних імен (закоментовані):
+    // let 1user = "Олег";      (Починається з цифри — заборонено)
+    // let first-name = "Анна"; (Містить дефіс — JS сприйме це як віднімання)
+    // let let = "Марія";       (Використання зарезервованого слова)
+    // let user name = "Ігор";  (Містить пробіл)
+    // let var = "Олена";       (Зарезервоване системне слово)
+
+
+    /* СТИЛІ НАПИСАННЯ ІМЕН ЗМІННИХ:
+    */
+
+    // 1. camelCase — кожне наступне слово з великої літери (основний у JS). Приклад: myVariableName.
+    // 2. snake_case — слова розділяються підкресленням. Приклад: my_variable_name.
+    // 3. PascalCase — всі слова з великої літери (використовується для класів). Приклад: MyClassName.
+    // 4. kebab-case — слова через дефіс (у JS для змінних НЕ використовується, лише в CSS або HTML). Приклад: my-style-class.
+    // 5. SCREAMING_SNAKE_CASE — великі літери з підкресленням (для констант). Приклад: PI_VALUE.
+
+    console.log("Всі приклади виконано!");
+  </script>
+
+  <script>
+    console.log("JS завантажено в кінці body");
+  </script>
+</body>
+
+</html>
